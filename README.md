@@ -57,7 +57,7 @@ The original annotations and longitudinal dataset construction are credited to W
 
 ### 3. DMULPN: Private External Validation Dataset
 
-**DMULPN** is a private dataset described in Wang et al. (2026) [2]. It was obtained through a formal request to the original authors and with their permission.
+**DMULPN** is a private dataset described in Wang et al. (2026) [2]. It was obtained through a request to the original authors and with their permission.
 
 **Data Privacy & Ethical Compliance**
 
@@ -87,18 +87,79 @@ Researchers are responsible for obtaining the appropriate permissions from the o
 
 ---
 
-### 📝 References
 
-**[1] NLST Dataset**
+### 📝 References & BibTeX
 
-National Lung Screening Trial Research Team. (2013). *Data from the National Lung Screening Trial (NLST) [Data set].* The Cancer Imaging Archive.
+If you use the datasets, annotations, or data partitions described in this repository, please cite the corresponding original sources.
 
+#### [1] National Lung Screening Trial (NLST)
+
+**Original Dataset Citation**
+
+```text
+National Lung Screening Trial Research Team. (2013).
+Data from the National Lung Screening Trial (NLST) [Data set].
+The Cancer Imaging Archive.
 https://doi.org/10.7937/TCIA.HMQ8-J677
+```
 
-**[2] NLSTLPN & DMULPN Dataset Publication**
+<details>
+<summary>📋 BibTeX — Click to expand</summary>
 
-Wang, M., Li, X., Feng, M., & Li, Y. (2026). LPNScreen: a longitudinal pulmonary nodule malignancy risk prediction model based on temporal interval and feature evolution modeling. *Frontiers in Medicine, 13*, 2011576.
+```bibtex
+@misc{NLST2013,
+  author       = {{National Lung Screening Trial Research Team}},
+  title        = {Data from the National Lung Screening Trial (NLST)},
+  year         = {2013},
+  publisher    = {The Cancer Imaging Archive},
+  doi          = {10.7937/TCIA.HMQ8-J677},
+  url          = {https://doi.org/10.7937/TCIA.HMQ8-J677},
+  note         = {Data set}
+}
+```
 
+</details>
+
+#### [2] LPNScreen: NLSTLPN & DMULPN
+
+**Original Publication Citation**
+
+```text
+Wang M, Li X, Feng M and Li Y (2026).
+LPNScreen: a longitudinal pulmonary nodule malignancy
+risk prediction model based on temporal interval and
+feature evolution modeling.
+Frontiers in Medicine, 13:2011576.
 https://doi.org/10.3389/fmed.2026.2011576
+```
 
-**Please cite the corresponding original data sources and publications when using datasets or annotations derived from these resources.**
+<details>
+<summary>📋 BibTeX — Click to expand</summary>
+
+```bibtex
+@article{Wang2026LPNScreen,
+  author  = {Wang, Mingyu and Li, Xiangrui and
+             Feng, Min and Li, Yanxia},
+  title   = {{LPNScreen}: A Longitudinal Pulmonary Nodule
+             Malignancy Risk Prediction Model Based on
+             Temporal Interval and Feature Evolution Modeling},
+  journal = {Frontiers in Medicine},
+  volume  = {13},
+  pages   = {2011576},
+  year    = {2026},
+  doi     = {10.3389/fmed.2026.2011576},
+  url     = {https://doi.org/10.3389/fmed.2026.2011576}
+}
+```
+
+</details>
+
+---
+
+> **📌 Citation Notice**
+>
+> - **NLST-derived data:** Please cite the original NLST dataset [1].
+> - **NLSTLPN / NLSTLPN2:** Please cite both the original NLST dataset [1] and the LPNScreen publication [2].
+> - **DMULPN:** Please cite the LPNScreen publication [2] and obtain the necessary permissions from the original dataset providers.
+>
+> The release of this repository does not alter the citation requirements, ownership, or access restrictions of the original datasets.
